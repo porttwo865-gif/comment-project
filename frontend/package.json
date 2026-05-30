@@ -14,7 +14,7 @@
     "axios": "^1.13.2",
     "codemirror": "^5.65.20",
     "codemirror-editor-vue3": "^2.8.0",
-    "echarts": "^5.6.0",
+    "echarts": "^6.1.0",
     "element-plus": "^2.13.1",
     "front-matter": "^4.0.2",
     "js-yaml": "^4.1.1",
