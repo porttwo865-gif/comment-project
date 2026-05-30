@@ -4,5 +4,5 @@ set -x
 set -e
 
 if [ "$(git status --porcelain | egrep '*.go')" ]; then
-    make
+    make backend-test
 fi
