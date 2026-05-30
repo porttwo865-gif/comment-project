@@ -34,7 +34,7 @@
   "devDependencies": {
     "@tailwindcss/typography": "^0.5.19",
     "@types/prismjs": "^1.26.5",
-    "@vitejs/plugin-vue": "^6.0.3",
+    "@vitejs/plugin-vue": "^6.0.7",
     "@vitejs/plugin-vue-jsx": "^5.1.3",
     "@xterm/addon-attach": "^0.12.0",
     "@xterm/addon-fit": "^0.11.0",
