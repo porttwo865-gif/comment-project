@@ -3,8 +3,8 @@ package middleware
 import (
 	"net/http"
 
-	"github.com/qingwave/weave/pkg/common"
-	"github.com/qingwave/weave/pkg/utils/request"
+	"comment-project/pkg/common"
+	"comment-project/pkg/utils/request"
 
 	"github.com/gin-gonic/gin"
 )

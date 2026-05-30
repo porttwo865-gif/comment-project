@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"net/url"
 
-	"github.com/qingwave/weave/pkg/common"
+	"comment-project/pkg/common"
 
 	"github.com/gin-gonic/gin"
 	"github.com/sirupsen/logrus"

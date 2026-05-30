@@ -5,9 +5,9 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/qingwave/weave/pkg/authentication"
-	"github.com/qingwave/weave/pkg/common"
-	"github.com/qingwave/weave/pkg/repository"
+	"comment-project/pkg/authentication"
+	"comment-project/pkg/common"
+	"comment-project/pkg/repository"
 
 	"github.com/gin-gonic/gin"
 )

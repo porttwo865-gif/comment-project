@@ -4,11 +4,11 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/qingwave/weave/pkg/authorization"
-	"github.com/qingwave/weave/pkg/common"
-	"github.com/qingwave/weave/pkg/model"
-	"github.com/qingwave/weave/pkg/service"
-	"github.com/qingwave/weave/pkg/utils/trace"
+	"comment-project/pkg/authorization"
+	"comment-project/pkg/common"
+	"comment-project/pkg/model"
+	"comment-project/pkg/service"
+	"comment-project/pkg/utils/trace"
 
 	"github.com/gin-gonic/gin"
 	"github.com/sirupsen/logrus"

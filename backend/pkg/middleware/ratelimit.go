@@ -3,8 +3,8 @@ package middleware
 import (
 	"net/http"
 
-	"github.com/qingwave/weave/pkg/common"
-	"github.com/qingwave/weave/pkg/utils/ratelimit"
+	"comment-project/pkg/common"
+	"comment-project/pkg/utils/ratelimit"
 
 	"github.com/gin-gonic/gin"
 )

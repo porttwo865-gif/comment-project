@@ -5,8 +5,8 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/qingwave/weave/pkg/utils/request"
-	"github.com/qingwave/weave/pkg/utils/set"
+	"comment-project/pkg/utils/request"
+	"comment-project/pkg/utils/set"
 )
 
 const (

@@ -3,7 +3,7 @@ package database
 import (
 	"fmt"
 
-	"github.com/qingwave/weave/pkg/config"
+	"comment-project/pkg/config"
 
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"

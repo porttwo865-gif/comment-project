@@ -9,12 +9,12 @@ import (
 	"time"
 
 	"github.com/gorilla/websocket"
-	"github.com/qingwave/weave/pkg/authorization"
-	"github.com/qingwave/weave/pkg/common"
-	"github.com/qingwave/weave/pkg/controller"
-	"github.com/qingwave/weave/pkg/library/kubernetes"
-	"github.com/qingwave/weave/pkg/model"
-	"github.com/qingwave/weave/pkg/service"
+	"comment-project/pkg/authorization"
+	"comment-project/pkg/common"
+	"comment-project/pkg/controller"
+	"comment-project/pkg/library/kubernetes"
+	"comment-project/pkg/model"
+	"comment-project/pkg/service"
 
 	"github.com/gin-gonic/gin"
 	appsv1 "k8s.io/api/apps/v1"

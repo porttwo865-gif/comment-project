@@ -5,7 +5,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/qingwave/weave/pkg/config"
+	"comment-project/pkg/config"
 
 	"github.com/redis/go-redis/v9"
 	"github.com/sirupsen/logrus"

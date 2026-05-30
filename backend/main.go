@@ -4,9 +4,9 @@ import (
 	"flag"
 	"os"
 
-	"github.com/qingwave/weave/pkg/config"
-	"github.com/qingwave/weave/pkg/server"
-	"github.com/qingwave/weave/pkg/version"
+	"comment-project/pkg/config"
+	"comment-project/pkg/server"
+	"comment-project/pkg/version"
 
 	"github.com/sirupsen/logrus"
 )
