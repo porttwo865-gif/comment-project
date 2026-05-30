@@ -1,7 +1,3 @@
-CREATE DATABASE application;
-
-\c application;
-
 CREATE TABLE IF NOT EXISTS users (
     id BIGSERIAL PRIMARY KEY NOT NULL,
     name varchar(100) NOT NULL UNIQUE,
@@ -15,7 +11,8 @@ CREATE TABLE IF NOT EXISTS users (
 
 INSERT INTO users (name, email, password, created_at) VALUES
     ('admin', 'admin@example.com', '$2a$10$5whQjJqSdL18PrEP.z/gZOubMKhFB38K0CvHWdnaQodb/H3yeG4J2', LOCALTIMESTAMP),
-    ('demo', 'demo@example.com', '$2a$10$5whQjJqSdL18PrEP.z/gZOubMKhFB38K0CvHWdnaQodb/H3yeG4J2', LOCALTIMESTAMP);
+    ('demo', 'demo@example.com', '$2a$10$5whQjJqSdL18PrEP.z/gZOubMKhFB38K0CvHWdnaQodb/H3yeG4J2', LOCALTIMESTAMP)
+    ON CONFLICT DO NOTHING;
 
 CREATE TABLE IF NOT EXISTS auth_infos (
     id BIGSERIAL PRIMARY KEY NOT NULL,
@@ -76,7 +73,8 @@ CREATE TABLE IF NOT EXISTS roles (
 INSERT INTO roles (name, scope, rules) VALUES
     ('cluster-admin', 'cluster', '[{"resource": "*", "operation": "*"}]'),
     ('authenticated', 'cluster', '[{"resource": "users", "operation": "*"},{"resource": "auth", "operation": "*"}]'),
-    ('unauthenticated', 'cluster', '[{"resource": "auth", "operation": "create"}]');
+    ('unauthenticated', 'cluster', '[{"resource": "auth", "operation": "create"}]')
+    ON CONFLICT DO NOTHING;
 
 CREATE TABLE IF NOT EXISTS user_roles(
     user_id BIGINT NOT NULL REFERENCES users(id),
@@ -93,7 +91,8 @@ CREATE TABLE IF NOT EXISTS group_roles(
 INSERT INTO group_roles (group_id, role_id) VALUES
     ((SELECT id FROM groups WHERE name = 'root'), (SELECT id FROM roles WHERE name = 'cluster-admin')),
     ((SELECT id FROM groups WHERE name = 'system:authenticated'), (SELECT id FROM roles WHERE name = 'authenticated')),
-    ((SELECT id FROM groups WHERE name = 'system:unauthenticated'), (SELECT id FROM roles WHERE name = 'unauthenticated'));
+    ((SELECT id FROM groups WHERE name = 'system:unauthenticated'), (SELECT id FROM roles WHERE name = 'unauthenticated'))
+    ON CONFLICT DO NOTHING;
 
 CREATE TABLE IF NOT EXISTS posts (
     id BIGSERIAL PRIMARY KEY NOT NULL,
@@ -107,7 +106,7 @@ CREATE TABLE IF NOT EXISTS posts (
     deleted_at timestamp with time zone
 );
 
-CREATE UNIQUE INDEX idx_post_name
+CREATE UNIQUE INDEX IF NOT EXISTS idx_post_name
     ON posts(creator_id, name);
 
 INSERT INTO posts (name, creator_id, views, created_at, content) VALUES
@@ -243,7 +242,8 @@ Right aligned columns
 Autoconverted link https://example.com (enable linkify to see)
 
 
-');
+')
+    ON CONFLICT DO NOTHING;
 
 CREATE TABLE IF NOT EXISTS tags (
     id BIGSERIAL PRIMARY KEY NOT NULL,

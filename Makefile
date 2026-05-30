@@ -38,8 +38,9 @@ frontend-build: ## build frontend assets
 
 postgres: ## initialize postgres database
 	@docker start mypostgres || docker run --name mypostgres -d -p 5432:5432 -e POSTGRES_PASSWORD=123456 postgres
-	until docker exec mypostgres psql -U postgres; do echo "wait postgres start"; sleep 1; done
-	cat $(BACKEND_DIR)/scripts/db.sql | docker exec -i mypostgres psql -U postgres
+	until docker exec mypostgres pg_isready -U postgres; do echo "wait postgres start"; sleep 1; done
+	docker exec mypostgres psql -U postgres -tAc "SELECT 1 FROM pg_database WHERE datname = 'application'" | grep -q 1 || docker exec mypostgres psql -U postgres -c "CREATE DATABASE application"
+	docker exec -i mypostgres psql -v ON_ERROR_STOP=1 -U postgres -d application < $(BACKEND_DIR)/scripts/db.sql
 
 exec-db: ## open postgres shell
 	docker exec -it mypostgres psql -d application -U postgres
@@ -55,7 +56,7 @@ docker-build-backend: ## build backend image
 	docker build -t $(BACKEND_IMG) $(BACKEND_DIR)
 
 docker-run-backend: ## run backend image
-	docker run --network host -v $(CURDIR)/$(BACKEND_DIR)/config:/config -v /var/run/docker.sock:/var/run/docker.sock $(BACKEND_IMG)
+	docker run --network host -v $(CURDIR)/$(BACKEND_DIR)/config:/config -v /var/run/docker.sock:/var/run/docker.sock $(BACKEND_IMG) -config /config/app.yaml
 
 FRONTEND_IMG := application-frontend
 docker-build-frontend: ## build frontend image
@@ -66,4 +67,4 @@ docker-build-frontend-mock: ## build mock frontend image
 	docker build --build-arg BUILD_OPTS=build-with-mock -t $(MOCK_FRONTEND_IMG) $(FRONTEND_DIR)
 
 docker-run-frontend-mock: ## run mock frontend image
-	docker run --network host -v $(CURDIR)/$(FRONTEND_DIR)/nginx.conf:/etc/nginx/conf.d/nginx.conf $(MOCK_FRONTEND_IMG)
+	docker run --rm -p 8081:80 $(MOCK_FRONTEND_IMG)
