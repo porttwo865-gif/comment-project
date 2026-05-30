@@ -30,7 +30,7 @@ db:
   name: "application"
   user: "postgres"
   password: "123456"
-  migrate: true
+  migrate: false # schema changes are managed by golang-migrate
 
 redis:
   enable: true
