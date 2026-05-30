@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@icon-park/vue-next": "^1.4.0",
-    "@xterm/xterm": "^5.5.0",
+    "@xterm/xterm": "^6.0.0",
     "axios": "^1.13.2",
     "codemirror": "^5.65.20",
     "codemirror-editor-vue3": "^2.8.0",
