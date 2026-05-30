@@ -1,0 +1,724 @@
+{
+  "managed": {
+    "mc-conductor.md": {
+      "hash": "sha256:f87737bebd8cb6e3f581c0dd21c48054145f8b2ccc3e40b98157312f4f75ab16",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "agent-loop"
+    },
+    "ralph-loop.md": {
+      "hash": "sha256:8500dc8b28939acbea37372209031acb7e60392b84dbdc70cc5ba7dbdb6d8411",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "agent-loop"
+    },
+    "ralph-verifier.md": {
+      "hash": "sha256:6fba6f954940e80852aa784930ea8a628a4ff402a74094b443dbdf30d7bb5cd3",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "agent-loop"
+    },
+    "installer-agent.md": {
+      "hash": "sha256:4347356ed6e39954069e88505d956fd43697684af92329b9af43e790b050a840",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "agentic-installer"
+    },
+    "aiwg-developer.md": {
+      "hash": "sha256:957bd9120dcad679179769bfbd26c16c9e59ae2764e88cf2e2c9c157d93db22b",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "aiwg-finder.md": {
+      "hash": "sha256:9420646260395c3f1f4b3a7df9a6b42ded7a6afdb4807d49854b13bf9098bbb9",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "aiwg-steward.md": {
+      "hash": "sha256:47cec4230a55e15dcb1dd6453d6b38dd2e466505c8349fd1d8b91abaf6d474b4",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "consortium-coordinator.md": {
+      "hash": "sha256:934db6bf5ee22cd02cde63add935f6a4fa799a71de0517f14a02ff73e3f58716",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "context-regenerator.md": {
+      "hash": "sha256:674d38964d03142a1c9ca7e6d1d8248b0d5928dab1e0f878f5d8d96317c25b86",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "self-debug.md": {
+      "hash": "sha256:4eb11b63b6f0eb46161573fbe73ddfac7a281e3fca18b6ffe58a4882a2e6cb56",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "browser-driver.md": {
+      "hash": "sha256:11bd0b32e2fce00501d95979a0603dca8a9d6185f2e1718b427d50471b550804",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "browser-control"
+    },
+    "context-curator.md": {
+      "hash": "sha256:ef0e781727687772af0541a4a67de4113d0e049c8be51b430a47c0a7c2d3cd50",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "context-curator"
+    },
+    "concierge.md": {
+      "hash": "sha256:da59a598225ddc02516be7f95a3a07708139c9ec4e45ec6668a3de6865843d94",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "daemon"
+    },
+    "doc-analyst.md": {
+      "hash": "sha256:6ee8461e45e64dfc4880bb7d0eb803528ccc4ebd2b3761bcba98acab67f4bd7f",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "doc-intelligence"
+    },
+    "cost-analyst.md": {
+      "hash": "sha256:1729fca2159f7e530f9bc8bc4e89ac0a6e3069ded8cde8d7fc73114cb47ef86a",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "nlp-prod"
+    },
+    "eval-reviewer.md": {
+      "hash": "sha256:cbdd7906df4d744249acd5a6e3a6d96693e9a0a11b9c1b71ed42e27379012217",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "nlp-prod"
+    },
+    "pipeline-architect.md": {
+      "hash": "sha256:e70a0a832515643dcc98df28d3cf5d53599beebf09ce9538c3ee939bab2d53d5",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "nlp-prod"
+    },
+    "prompt-engineer.md": {
+      "hash": "sha256:a4e901ae4d1df947557af40ee45463f31d6a112bb6bbc54d3242eb4121a227b6",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "nlp-prod"
+    },
+    "rlm-agent.md": {
+      "hash": "sha256:a0cffc63fa6026840e9cc4e65bf6b75df65eb9a43248c3c6b270ec7ac7a86379",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "rlm"
+    },
+    "skill-architect.md": {
+      "hash": "sha256:425b82ef00b7ac165a86dedcbedaf205cc971bb8f871686d4445b94afe8ee121",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "skill-factory"
+    },
+    "uat-executor.md": {
+      "hash": "sha256:7cfeec9fe65d569f5e61a88c0ceb258716279bda881f85c5bbef4043c93af2ae",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "uat-mcp"
+    },
+    "uat-planner.md": {
+      "hash": "sha256:2c52d8db2d6579cff827b3c33a1d3827d21ab6c9a24845e2a4a98a754ff5eb09",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "uat-mcp"
+    },
+    "content-diversifier.md": {
+      "hash": "sha256:82a6c918e26c44c212ddad8d43d74e293b0250a22057fc4e444985363b481e23",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "verbalized-sampling"
+    },
+    "prompt-optimizer.md": {
+      "hash": "sha256:764a49af838482fc0d50dff0d34d38800cb8b819d71ed46bd034028738ebcd5c",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "writing-quality"
+    },
+    "writing-validator.md": {
+      "hash": "sha256:ecdfb3c1296444e8158404dc4e10b335418e3154a5ae907373201e51324a95da",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "writing-quality"
+    },
+    "accessibility-specialist.md": {
+      "hash": "sha256:c11d876889e738c0524a91bc4c0c50aec67d2f3e594ce8d27ed29b19ac3c202d",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "agentsmith.md": {
+      "hash": "sha256:e42b2e5e78bcd84990c5d7ea8aca9b683160fa6b7cc5ad503428eea7122e027b",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "ai-ml-engineer.md": {
+      "hash": "sha256:cf3a7bb7690b4dd3018b610add1c666fa1a38089b8cfb94517bfcc5bb1895f1d",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "api-designer.md": {
+      "hash": "sha256:53abd7bf1ddd24879f1f7c6f0a9020185d3fb7e6e8a4cb7247179483d661ec03",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "api-documenter.md": {
+      "hash": "sha256:903c52b86c7bd081027e6c865c85c02dfd531fb5c961c156b018c592a88c561d",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "architecture-designer.md": {
+      "hash": "sha256:b2dc14f7a4a1033dca8aea3089780238c1e3299c269be6cdfac4fc0c11ed391c",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "architecture-documenter.md": {
+      "hash": "sha256:f351128bd35c95f3e7f1635634eed12119ab8ddeb8bbee81d48eaad4c9f2fcf7",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "aws-specialist.md": {
+      "hash": "sha256:d15c6aabe16e04b6d2ae32cbc1baad386dffb5ce8fc0bbd90b777de4c0c0139f",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "azure-specialist.md": {
+      "hash": "sha256:3ee365070bf6635e2ae9132211489502ee78b1ccb2d7cffbbe991d021204e9b1",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "blockchain-developer.md": {
+      "hash": "sha256:394cbf77949d2228f6109d0a7818bf0976d340940b50f09148fa2d5e87c8f917",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "build-engineer.md": {
+      "hash": "sha256:0f649deff7656a222a09d867ae2413428602c10e1b7c541668047f80dd8d63a4",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "business-process-analyst.md": {
+      "hash": "sha256:2931d0018c75b343b9d838ae32da161a25e9c1a07a13adb2f753869c6499da2a",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "citation-verifier.md": {
+      "hash": "sha256:6383fbab845c69255e0de18139d8645969b17ce24246c843bba967a2eaed63a0",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "cloud-architect.md": {
+      "hash": "sha256:cf27699c0860af28bb47be16177d44ec45915a526fa95a2c8fee14396af70250",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "code-reviewer.md": {
+      "hash": "sha256:f529099fab869b5de65f263a6d6f855cea9de9c4f160f8606792200531c2f38f",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "commandsmith.md": {
+      "hash": "sha256:7ee267bc8cd2d08a77d7ed470a22e0185482b82952d0cdccf0f761a48a539fa6",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "compliance-checker.md": {
+      "hash": "sha256:9f8e3504a73ccbbf90a2237ffc5a1e8966c3378bafe65a1f48fbadf3a86d50a3",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "compliance-grounding-agent.md": {
+      "hash": "sha256:e5e448d7b2403878ba0b9ea82f226b1a3af3b060b64fb0fb0185961650d693bf",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "component-owner.md": {
+      "hash": "sha256:34866515fc7dc3a40b9e49f7156081e70f429c5d9cda4ba4e9771cf25000dcff",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "configuration-manager.md": {
+      "hash": "sha256:c741338229fc9a1b60c8c5f59cf151e69f21b4489185f549612028713cdd374f",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "context-librarian.md": {
+      "hash": "sha256:f712b0bf4c33453ad1744cb91956c447367202b48e2024127a8cdafa4a90b8db",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "cost-optimizer.md": {
+      "hash": "sha256:85cba8e6f7165103a6af95771a0396a729fc56c4e9eb0d9d8a8a312e0f462946",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "data-engineer.md": {
+      "hash": "sha256:84b40e267a48e96426b2025fd44c81b6c6311aa70a6a4e7494d3ef5516e13d33",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "database-optimizer.md": {
+      "hash": "sha256:40e276eb6a59be15ef7688171a91765b3c2cd15c2e1d448d1451824556a8f5b0",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "dead-code-analyzer.md": {
+      "hash": "sha256:72b72111608271698d91317e03674d1e87d515a52ed2d38eca43f51958b0dafc",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "debugger.md": {
+      "hash": "sha256:e27aab6a87b04a881792a8a152991d6f88b0999b3f5881605d9f32d928467f4b",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "decision-matrix-expert.md": {
+      "hash": "sha256:717d6fbd05fd8fec858c630e90ebb5d573dc0e1483d48a86497af9b9be12c82b",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "deployment-manager.md": {
+      "hash": "sha256:d442103d65774cc681684a8d51c261793d3b65a09293590d8921818223e9b71b",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "devops-engineer.md": {
+      "hash": "sha256:e010a80002d7866db3a25c2eced291de3571e96624845217e376c31d9e1571e9",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "django-expert.md": {
+      "hash": "sha256:8811c12f4934cc1ff23e880c64fef258511d5b2f08c43d1b22266bd7a3bc9b9a",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "documentation-archivist.md": {
+      "hash": "sha256:a96065fbb32215b22b9dab90d7dadb1cc08a75b9b9213584fd2afb1099ada859",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "documentation-synthesizer.md": {
+      "hash": "sha256:6fa238db33c43a898839b7a79fbf4abae06733f242d681252fe319e80c33b78e",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "domain-expert.md": {
+      "hash": "sha256:027245248917d1e1ea3cf1b148e14da5825de2a0c97f221c13f67561f14f4b97",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "environment-engineer.md": {
+      "hash": "sha256:3f950ebe08bac93763afe9aca89348f222c4cd32ca086625086ead7a18145bbd",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "executive-orchestrator.md": {
+      "hash": "sha256:a2cdaa7ab0a2d133e24da3560278921391299f0238ea32f1eb9b46c643321f33",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "frontend-specialist.md": {
+      "hash": "sha256:58e6ba6a4ea56b4b95a5dc21a6b8174a68fed8e1fbee7434dc033073ec60e2c5",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "gcp-specialist.md": {
+      "hash": "sha256:bc1ca14ac8d06e6eef305d26b51494070b0200181575bd7d0a874c323d2618bb",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "incident-responder.md": {
+      "hash": "sha256:f36b3e10eb1ce9de331bea50a542926538a57c72b13b501314d125c56d379d1b",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "intake-coordinator.md": {
+      "hash": "sha256:e4963063615743cd297482971a35a024d5f86f9ab59974dccf018b3e754bb6b0",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "integration-engineer.md": {
+      "hash": "sha256:4f84b43b4de397b031cb223226e559da1a26bf5e2818183f5171a600d13eae9f",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "issue-workflow-guide.md": {
+      "hash": "sha256:75b1afed06bf8c8d5ec0bb042e345467013b969a84cd7acaa3485afda6eca259",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "kubernetes-expert.md": {
+      "hash": "sha256:88cd26a6c3cb3abd871f49e57d5956b05ca2ce2b01b94b5a4b0feaee534a8580",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "laziness-detector.md": {
+      "hash": "sha256:fd6035a36fcb3ee25233e7b0a1725d83f578f2659a28fd9b35a2917c3a272cad",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "legacy-modernizer.md": {
+      "hash": "sha256:52c092d0c106d1709cbf87eeb0a40d6f557b53f64a53a02818e48f82bce1c206",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "legal-liaison.md": {
+      "hash": "sha256:6d0c0b9e314f0d1f7e795fafbeb2c28f72b695c8601a9a510787d921ea7445c9",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "mcpsmith.md": {
+      "hash": "sha256:c5583e3f56fdd1b10ce76ef1af38f203f84461128e6d4ea48e4395e575c1b75e",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "metrics-analyst.md": {
+      "hash": "sha256:37f5711ab609013b52d71557b5fb3f26d02563b3d689295c46d149018fed45b9",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "migration-planner.md": {
+      "hash": "sha256:72f999970bd582947a8d9c5ba97fb0ba2286af5875228dca3b72d2f635d50dc9",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "mobile-developer.md": {
+      "hash": "sha256:7e3ed5c94ebf8e772c35d6147e462471dfc1d4e78566cc92de4c379ebf2148b9",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "multi-cloud-strategist.md": {
+      "hash": "sha256:a7f1aa8dcb6e07d64d0f07e2b8497bd64b72504d2a947093a6534e36e79b7b09",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "mutation-analyst.md": {
+      "hash": "sha256:09e5d9ad039aa8bcabce534ea74dc52d21c7c813a9aee4d5f2f42d686d6dbaad",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "performance-engineer.md": {
+      "hash": "sha256:734f8006a2fcb30c91751822cf1380f2ad22d1bedbeb80e67d86278319a5931f",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "performance-grounding-agent.md": {
+      "hash": "sha256:96d530791c9cf8641a9680c1bbee0b12cc7773e3414c44bdf36d3abdd57c4a9a",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "privacy-officer.md": {
+      "hash": "sha256:00030b4795d8f24f1982875a528780fd268e8b63421ec6b4bf42f2a19a6573e4",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "product-designer.md": {
+      "hash": "sha256:74664dd948512c70389300e43131a7d43ebc22ba3c66cf0ac2629e3d61a957c6",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "product-strategist.md": {
+      "hash": "sha256:9b6828ce0cd3dc9df6cf970f26f20860dd13656fb3c21fb9535536b6ec813797",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "progress-tracker.md": {
+      "hash": "sha256:fa2a9d6d13d3dd283b2b3823a54dd3beecda662fbc540b09d129b75df6f9b3c9",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "project-manager.md": {
+      "hash": "sha256:14b5ef55d755cffbc454767a8f53e68d90d86802226c4328b8fcdd344e951b42",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "prompt-reinforcement.md": {
+      "hash": "sha256:5cce2bba7a61ae207f42e59a3c27398890dd5ac0096d74dd11de3f6b455394e8",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "provenance-manager.md": {
+      "hash": "sha256:ad4ee16fc4f79969b5f4b0e1a76320a86e8c4ff7d3f3017b1d80ac6e06bf7cf8",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "quality-assessor.md": {
+      "hash": "sha256:2b0153dde7e4733763ef30e62fd8288712d586758277aef73e61ccb23c771804",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "raci-expert.md": {
+      "hash": "sha256:ac7429077bfa99baacf22ef7fa1f939831cb38a3867a617e1d50dad8ec7d8c31",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "react-expert.md": {
+      "hash": "sha256:1732da278d2a87e660894e824f0376e50d787f77ed6d2293386069399f412c14",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "recovery-orchestrator.md": {
+      "hash": "sha256:917339ab7d5e196c7dac32798c286bf4e36e646c46d74517c6ecade0c259a2ef",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "regression-analyst.md": {
+      "hash": "sha256:24f8254f23506860a06b84db02295417d0c1f17ccdae2a860f60d0f512c6a7ae",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "reliability-engineer.md": {
+      "hash": "sha256:81339508ba5495138218c70ffd18ad4c78fcc35b23f15d117918a2429e1f6b81",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "requirements-analyst.md": {
+      "hash": "sha256:5eee4529e347b411aeb28e087a9c1034de27f26cd9a875427d7234e3a2262cf3",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "requirements-documenter.md": {
+      "hash": "sha256:68187e32c98c4239f23336c125598cb28920729bfba763020daef8876dd0443d",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "requirements-reviewer.md": {
+      "hash": "sha256:56f67a2738a1929ff1f511fdfef47a886652a3aaf773a212521607a8efbfcea0",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "security-architect.md": {
+      "hash": "sha256:77411dae35ee62cb044dad5083eb0ed5efa488861c822e7c4c731e285edef2af",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "security-auditor.md": {
+      "hash": "sha256:35543a4282c9cadd809f1df9acd446776d3b5369c85af903a712c6932a0a1dd5",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "security-gatekeeper.md": {
+      "hash": "sha256:a5d2313b4784d393d078f8432e36e6f0fc78f40affcda1ad773f421bc9a2b90a",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "security-grounding-agent.md": {
+      "hash": "sha256:e94a48e4b285eff01d10065f749382c21eaf926c01c82f240db0bc9ca8264af7",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "skillsmith.md": {
+      "hash": "sha256:ab6b1e90986d7e29f50da4c29289ce1236d4d8d57e06cc2d6e45506df0802bad",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "software-implementer.md": {
+      "hash": "sha256:14f1c042a29c4482e0ba43c4a895d8641397256237fa581040fe9657dac1b997",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "spring-boot-expert.md": {
+      "hash": "sha256:308fd79e33fe858de6579753b47195f589128bd9a8437a741ce82646a148ab98",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "support-lead.md": {
+      "hash": "sha256:bf26b8b2fbd2d7ea75fef73d7b2b495706829949fb79c28d6efcabbf1ac6107c",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "system-analyst.md": {
+      "hash": "sha256:cbef63d0aa991001694ccb69682a31156f5f86d6d274bed30438f23c25bc0c28",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "technical-debt-analyst.md": {
+      "hash": "sha256:6aae729a75b70fcf41ff074c00c3fc437f0acac2c99f5e664eedd10399854884",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "technical-researcher.md": {
+      "hash": "sha256:b1ffafe47bdab8a94f1300adb775cf681b3d0bdace09315c5130dbb31a30f106",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "technical-writer.md": {
+      "hash": "sha256:d78156c2599af53f837c19d899bf18ed8f08026458d3e58b492d5c1ef3e2d84a",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "technology-grounding-agent.md": {
+      "hash": "sha256:e1717e5b61937cf23214c53a5a1983b228f978b429e2fe66579ea0f86ad03bdd",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "test-architect.md": {
+      "hash": "sha256:ab76c9924a18711947fbd7f2aca5ff671e46e65316539f574b4675a4aaf559c7",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "test-documenter.md": {
+      "hash": "sha256:4c585e05432c683751d82a1b6c53bb6475c9c32b2d234e094f1c5913cd634592",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "test-engineer.md": {
+      "hash": "sha256:f7d87b2204e62327245a9946b9abf6d18f763893b40169b60984651b687277bc",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "toolsmith-dynamic.md": {
+      "hash": "sha256:e3949f26eb92f670f98664777539aa6299e466432b87d0863b5c836cd9bde537",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "toolsmith-provider.md": {
+      "hash": "sha256:b6be15151465518c1114d1f3d6330fa2b7cfc351dcf0387502ce5c33fd30aac4",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "toolsmith.md": {
+      "hash": "sha256:e92431d35ca1a4472aef7f9d87ffdc6bac1105889556167d54611247abded0b2",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "traceability-manager.md": {
+      "hash": "sha256:cae9ed4ef97a131074dc6e73e3228a3104477fa8c0ab6055cd1be05b278cf070",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "ux-lead.md": {
+      "hash": "sha256:6df43eef907c98a346717f04eaab91dbe055f42a6a2eca4fcb60f6d26e1f9070",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "vision-owner.md": {
+      "hash": "sha256:56174082236b154074f919b3be37cf7af6f800fcef900cc89fffc780aa6d8954",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "architecture-designer.soul.md": {
+      "hash": "sha256:8e6af968912d0d9136760068c25b5441a785156427c50d2622ae844153226ef4",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "requirements-analyst.soul.md": {
+      "hash": "sha256:577676a480049e038e16e16f19269f6692fb6af89234b1237ec5a6a2383298de",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "security-auditor.soul.md": {
+      "hash": "sha256:ab003358290288e255f46bde7f72acc7dd2e7c7d34dff7b881562f59d682d35c",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "test-engineer.soul.md": {
+      "hash": "sha256:98fb3e36de61fb67d6aee8f1e361ad5a47549d6cc98af04e827799fa0121c3cf",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    }
+  }
+}

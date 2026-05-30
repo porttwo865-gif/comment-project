@@ -1,0 +1,571 @@
+{
+  "managed": {
+    "RULES-INDEX.md": {
+      "hash": "sha256:91f0c62def6b98f67c74bdd55967964c300fcd1e193c2eb0c3659c9f76d9ebc2",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "agentic-installer"
+    },
+    "activity-log.md": {
+      "hash": "sha256:736f7ce8a4b19babe28374fe8594bd8f699dea98879471c6ba564c893daa2082",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "agent-deployment.md": {
+      "hash": "sha256:65054f39467c35f3ba93dcb8a8629e9129af803d02ca24510b378af9e0e9b6ac",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "auto-compact-continue.md": {
+      "hash": "sha256:8ad49f07a5a4f173ab81850dce500372e3e2f79a73b5bcf461f5fcd7e150704f",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "cli-secondary.md": {
+      "hash": "sha256:9d19980d7da31712cc90a2c4b2ea97d915cec4278cfab7d32223b320ad593d00",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "context-bloat.md": {
+      "hash": "sha256:8cf94381991d92183d003c770cb8cc1a586829d8c7cbca5325bceeebe88cae64",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "context-budget.md": {
+      "hash": "sha256:38309e4c0e30b55e6e4deef954c2a91e06075b1aaf7fdfce2bbe2b428b0d6873",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "debug-source-not-output.md": {
+      "hash": "sha256:3ce110b692a3862786224e47dff7ff390de36ece30ee0ff4a9ab9167a641a71a",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "delivery-policy.md": {
+      "hash": "sha256:ead256b89846ac3035b352a959511680800944046672269bcda712a1410f1b47",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "diagram-generation.md": {
+      "hash": "sha256:91dc53f08382e0a0e484bd5abe13e8865d9f83db3f702776916348d340822824",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "escalation-discipline.md": {
+      "hash": "sha256:3dd2bca15de2ac4480e2e5c267a681e3ae07b31ed981fa79960c9bfd1fb99893",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "god-session.md": {
+      "hash": "sha256:1ddead4cc7d8b52d99b5590693572a5d25a740d4cd3fd5f1a1fe56db333cea3e",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "human-authorization.md": {
+      "hash": "sha256:e6fab03cd9fcd01acb1d9464037d11db1b9fad33526c29f38d964e917443fbc5",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "implicit-dependencies.md": {
+      "hash": "sha256:772db7a32456bdf6be0510d00a648ed4f6bb621ae42ebbaebe479926a2542c25",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "instruction-comprehension.md": {
+      "hash": "sha256:b2be6b173bd722f3d84296bf4c47111af1fa1edddf35de2038503fc4e5cde1f2",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "native-ux-tools.md": {
+      "hash": "sha256:4ed42048855a807ada3d58ee11a3b786afd8043236eba95c618a950dff84ef4c",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "no-time-estimates.md": {
+      "hash": "sha256:d9b464521106971cbf6583f6f0541e3e84512f989208b4db6234c5d65b706178",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "parallel-then-synthesize.md": {
+      "hash": "sha256:bcef6d57caefeb76a5dc06ed4ac7f1fc761196fe8a7fea888ba348a5e6edcf36",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "post-commit-index-refresh.md": {
+      "hash": "sha256:9fda812aaf44b6296eeb8a9e44043de20fa42d8feb4ccf5e4ca55f9ec3af6511",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "quiet-mode.md": {
+      "hash": "sha256:109d3995d23835847413b623463a23f2805078c319ac34b61aee27fe695d7346",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "research-before-decision.md": {
+      "hash": "sha256:06b842c34196c5830c78979fd23cbff48e7881136b145d0c9f99706dcd06b460",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "respect-repo-access-manifest.md": {
+      "hash": "sha256:b7fe8d81d9945cf6a11e8ad9151bb77e324a1e66ce94f533b2dc09b984e4da45",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "sdlc-right-sizing.md": {
+      "hash": "sha256:74dce367a9696ce2464f57cfe3df6b0147a5315903e1561a2964b3137f7d30c7",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "skill-discovery.md": {
+      "hash": "sha256:c26e7a37d986d82a8b0aed1a353c66f13d51d6f7ca37eec68c5a0161e26055cc",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "soul-enforcement.md": {
+      "hash": "sha256:e8d3a27803990da37127c79b329b916960834747993b264afa5114b822be70a0",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "subagent-scoping.md": {
+      "hash": "sha256:c39a2ab83510fbe37bdae61719a3582ef1f36923c50e8686ae57736202020703",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "tool-quota.md": {
+      "hash": "sha256:fb77ed6a7fe77f85e9d78406ee254d830a6269e7cc4a7d10b46e0148548d5942",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "vague-discretion.md": {
+      "hash": "sha256:f0d0a057cb9e3ddeff2c173b80683e6146321ce18667c22594ed64c288de18e7",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "aiwg-utils"
+    },
+    "browser-control-safety.md": {
+      "hash": "sha256:fbf5972fc4f04254826ccf2a69bcdcf5ac7ce004b069ae3483345ca7d401036e",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "browser-control"
+    },
+    "color-output-format.md": {
+      "hash": "sha256:f2fbed27804d3e45cebc6b957b7c474deed60968dd2d50507ec7a8f62b9f48bf",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "color-palette"
+    },
+    "distractor-filter.md": {
+      "hash": "sha256:7a8faced43784d9e5ffa044b32de6dd87407903defcba636e0b365c1e396501a",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "context-curator"
+    },
+    "scoped-reasoning.md": {
+      "hash": "sha256:1baf30ad48ac8e357f02811b6aa42f97c46dec284b392fe15d6ad45b7999ca1c",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "context-curator"
+    },
+    "daemon-interaction.md": {
+      "hash": "sha256:a9dfadc61a7e88f179383bcf7402e7b9f4355f726a5229b5361686b85cb09935",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "daemon"
+    },
+    "prose-bridge.md": {
+      "hash": "sha256:673316c0c4d16568d4132f5e90d5c3ddbcd5389b4ec291650ec3a88572c11907",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "prose-integration"
+    },
+    "prose-resolution.md": {
+      "hash": "sha256:e21ee24b7c5ecf562bbf5fd1f81552afd858eef786beeec8f2e3c71f96756b7f",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "prose-integration"
+    },
+    "rlm-context-management.md": {
+      "hash": "sha256:0e0b0c53779b453c1fd081105e5f5a941e5e3d287bb41a79a08aaad4f6484138",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "rlm"
+    },
+    "diversity-awareness.md": {
+      "hash": "sha256:0478a6075ac5aeb630ef052869a568a82e3aee6532a00686d91a0bca4472cf37",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "verbalized-sampling"
+    },
+    "voice-framework.md": {
+      "hash": "sha256:dd333076a433797fc7cb10da10dbb8afb76a90cf986e5088a5267c4d6ffcad70",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "voice-framework"
+    },
+    "actionable-feedback.md": {
+      "hash": "sha256:927b0140f3e89c08bd85efc90b7ca9df90ece7f9d793a460c8fb7d6fa2b253a1",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "agent-fallback.md": {
+      "hash": "sha256:34c2216adf16c357d1c810cf96f856b2eafb9c08357b2a15b32501ed726aeb26",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "agent-friendly-code.md": {
+      "hash": "sha256:181bcb09b612db1320723e2a96fb0100d13dd2ca422a1dc8161eae354f1db217",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "agent-generation-guardrails.md": {
+      "hash": "sha256:c3b5d692ba2a74f9f0c33041e08e7f811aa3ab232203701c125a12c005c50bb2",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "anti-laziness.md": {
+      "hash": "sha256:d5fbfda346a59d271072f62c3f564e4259e35ec542d24b7b5bde26952609d741",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "artifact-discovery.md": {
+      "hash": "sha256:0a8c1a1f3bf6ba92bed5f062aa2865b4e614b6d11836dba63501f03093dc4f1e",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "auto-reply-chains.md": {
+      "hash": "sha256:8d66984dfe15c60dc5ceb12cae9daaedca7e2c30e63fc7c6b0c784a0ee69c376",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "best-output-selection.md": {
+      "hash": "sha256:e0ccd36cdc6b26deed9e08576ae8000e4887421269529aa4b02f047bce6e4292",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "citation-policy.md": {
+      "hash": "sha256:5c951bd14e9bfb5723a1c0f4e1a718561a1c9369fa6fb5f7f0d7192bdba4e68c",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "config-in-environment.md": {
+      "hash": "sha256:17d39307b0c9e9908330b933d6d513e819e69e526dae3523cedd7283fc7ea5f2",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "conversable-agent-interface.md": {
+      "hash": "sha256:2e317766e184d7a8f62452197244daf8507d24c961348fa015dedbab692fee70",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "criticality-panel-sizing.md": {
+      "hash": "sha256:b38166786b1217f6f627523870eae837ff34c8246a3036059957fcac6d5f9ec1",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "disposable-processes.md": {
+      "hash": "sha256:61f0dfa294e3805620dc65abe49cfdcd6a118e7ea2c5f9b2d91c79e7c71b4595",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "executable-feedback.md": {
+      "hash": "sha256:5b102717e23cba5fe72dd8d4e8faddc250e4d515dbba34fb3323c3a7ff1e5cca",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "failure-mitigation.md": {
+      "hash": "sha256:802e4e94436228140e3edd2989faa336aad299c11788c07eb9669bc8fdb827b6",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "few-shot-examples.md": {
+      "hash": "sha256:24004f69e6a495c524e6d594a92d21661f19df4f658fbc2177f8608781869d94",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "hitl-gates.md": {
+      "hash": "sha256:af3f2145033da4241ee3467f88306c1ddf1f7ebafc61119e4ff2bbde4bae967d",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "hitl-patterns.md": {
+      "hash": "sha256:6c9ec1e8fbe9106437f2d3e19f3a30dd8d02bd47b5bc267f3ab121f2bbfa44d8",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "human-gate-display.md": {
+      "hash": "sha256:014671c8358e0522582e946b91eb4fe528e2ee77fa4ad9bc2622adedaefbb752",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "index-generation.md": {
+      "hash": "sha256:44d8c109db481107a70e7177c526fcc4f16ebe28ec4f04aab21c19cf01420112",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "logs-as-event-streams.md": {
+      "hash": "sha256:a4e7656cdb78f8840da1fd0842796d89063b3cde7f20ef44632894e1dd0451ac",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "mention-wiring.md": {
+      "hash": "sha256:c97c8c65926f03dd89d4d23fbf108dedd52933997a780a9b16b90f6ecdca22a8",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "no-attribution.md": {
+      "hash": "sha256:8d7b4b0e9fd11c285f47a6a59e66f492a6f3f5076543f27d01ab8a9caf3627c5",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "progressive-disclosure.md": {
+      "hash": "sha256:23b0fa27fb9fcd41c4dacd46c4c47eef6e98d27ff1163319615b2c975de4d42a",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "provenance-tracking.md": {
+      "hash": "sha256:4552df82d857e3b30a887b8fbb799235163030ccddbdbf8f291e1ca8e3f3add1",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "qualified-references.md": {
+      "hash": "sha256:25bbaef08fe6022e8395e0ecc967e0ec6ff7646d540f0043274ada77ea4f4920",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "reasoning-sections.md": {
+      "hash": "sha256:7c4cb314661509f3827efa60e17c7665fd8c68ae7b7aaba97ff028093ae4e434",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "reproducibility-validation.md": {
+      "hash": "sha256:c9c52794d446040fcd297a50297aa73b9eebaf5eb775b473277f8c49df552614",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "reproducibility.md": {
+      "hash": "sha256:b262ddc5d29e849eec926b0868a599e7832e72bcff6de00352f16608062c8c50",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "research-metadata.md": {
+      "hash": "sha256:aa813ad33364108dac11b421377829a2717d47d97ccb7aa790864e3f85500316",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "sdlc-orchestration.md": {
+      "hash": "sha256:81c1d8182f98ce72650418638dfcedf00e3952c1036dfd5be885c1c223b08415",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "self-maintenance.md": {
+      "hash": "sha256:819096643a0ea75748b9b8e3cad0cbc8d89476dfb31ba7759cf5e79714e54c0c",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "stateless-processes.md": {
+      "hash": "sha256:63394f35166866fba2b20f84b584a57e4f1612f5e288dc7e0690034f94f4208d",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "tao-loop.md": {
+      "hash": "sha256:722f7f6192bfe476a2d5979810b4664bfb88d19961f4252531364d5777dab64e",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "thought-protocol.md": {
+      "hash": "sha256:0833ff8437fa003306d07d0f1c8afc214d11d7abce80f711526e0e6f920d2362",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "token-security.md": {
+      "hash": "sha256:09b5a279da5a6ec6d71c297e4cba4ee1b1882767065119e5d04de3b9f41702a4",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "versioning.md": {
+      "hash": "sha256:6f139f3eb92c622230b30af36e8e15484d33a15a68e0c821030931c63b0fc61f",
+      "source": "bundled",
+      "version": "2026.5.12",
+      "frameworkSlug": "sdlc-complete"
+    },
+    "installer-authoring.md": {
+      "hash": "sha256:bdc7f19acfb6c6f440e6c502b9b33c5ff5022100b84590e31a3c1d88d835cfe3",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "agentic-installer"
+    },
+    "installer-safety.md": {
+      "hash": "sha256:ef1f2a22348f93323a70815db95e91a6bc3a1036838145f0a61a8dbf4cb88609",
+      "source": "bundled",
+      "version": "unknown",
+      "frameworkSlug": "agentic-installer"
+    },
+    "dev-ci-self-contained.md": {
+      "hash": "sha256:f946a8b3f0860f39d4bad8c6e4965e327fdfd4779607f696354dfd712e58e24c",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "dev-idempotent-builds.md": {
+      "hash": "sha256:e0d8db11574ce436cea1fc283665e6a6f01aabe62069c9db4fc681894335dd5f",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "dev-pipeline-safety.md": {
+      "hash": "sha256:d47cdd9eec1bafb1c72a35336cd7d65b47916e2798dfa14c995fa03b7a054e76",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "dev-secret-hygiene.md": {
+      "hash": "sha256:d727256914bdcfc0711ff6db0e3c3af1cfaca39aee07ca155cfb9d51f9bd4b43",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "it-asset-authority.md": {
+      "hash": "sha256:6383b27eb2b917d9770839ae0e04a8851b90c9ffab60e9414ee49b477d5bfc23",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "it-change-control.md": {
+      "hash": "sha256:306d039cb00e8246883dc286a8065c114c6627f9dff26b98ec6a9a2da4339ffc",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "it-dr-validation.md": {
+      "hash": "sha256:e4e194edd1586912866b5c02581cef0165d95614f1c28aec552aff1f1f3aa16a",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "it-service-health.md": {
+      "hash": "sha256:0ed1184b35f2518770e169e3880c930e0cb3ad84465382999b2a7a6716ed897d",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "net-change-blast-radius.md": {
+      "hash": "sha256:6c35bf728b329d2ef30ae95ededc6f364f2a00d294ff5a6af2e6c0726bfeb2f9",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "net-state-authority.md": {
+      "hash": "sha256:f15f7f0f01c2cd224aa2b9ec04c4f417683dd109ad15b16f90f1434062af5c51",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "net-tunnel-safety.md": {
+      "hash": "sha256:eda36cc4a3f03fb188a99e797fe076638eb4cd91b736cd77be26cae2662d3d55",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "sec-access-audit-frequency.md": {
+      "hash": "sha256:d5979b823d35ccfd771fbdc1c48d6b48560e15fa758dd3c22ffc57e6d62cb997",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "sec-cert-expiry-gates.md": {
+      "hash": "sha256:6f18d6a0238e7fe5d4a81bf0b47a521cc40ba43190c90215c4da383f8561560b",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "sec-key-material-handling.md": {
+      "hash": "sha256:2697c269e31fd9b305d62c13b52e6365d6a30034124c4540cc4b89d17622dfe2",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "sec-luks-dual-phase.md": {
+      "hash": "sha256:3043abbfcbb68ca64b3285a00ec320c3b4a303b62d6af115fa7306142d2ea257",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "stream-pipeline-gates.md": {
+      "hash": "sha256:16b4539f11757b109c33c8330b3798ba19f2ef591355ced5820432427a604a0f",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "stream-safety.md": {
+      "hash": "sha256:93bb7a18876df4b853e3b71388e749b373c77a00de438c53b164a1d0eb3e568c",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "sys-hardware-safety.md": {
+      "hash": "sha256:b7b0b54cc9bd4be06e8ea17a4b7b22c3b75011ee78863a5da7a5ef406f2903f5",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "sys-host-independence.md": {
+      "hash": "sha256:6341707d865e8fa321396ec09786e699c47a997d68e904b6d7df8a944d052223",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "sys-immutable-base.md": {
+      "hash": "sha256:3c1d3be28a43becd0498939899ba509ae23b8566a755133bf051b174ab5c67fc",
+      "source": "bundled",
+      "version": "unknown"
+    },
+    "sys-interactive-gate.md": {
+      "hash": "sha256:db32404a58c86402288e931d47086ef904f59aa8f275ba911f31ed267b59ba84",
+      "source": "bundled",
+      "version": "unknown"
+    }
+  }
+}
