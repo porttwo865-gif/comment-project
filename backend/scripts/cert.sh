@@ -4,7 +4,7 @@ CERTDIR="$(cd "$( dirname "${BASH_SOURCE[0]}" )/../certs" && pwd )"
 
 pushd $CERTDIR
 
-base_subj="/C=CN/ST=Xi'an/L=Xi'an/O=weave/OU=weave"
+base_subj="/C=CN/ST=Xi'an/L=Xi'an/O=application/OU=application"
 root_subj="${base_subj}/CN=root"
 frontend_subj="${base_subj}/CN=frontend"
 server_subj="${base_subj}/CN=server"

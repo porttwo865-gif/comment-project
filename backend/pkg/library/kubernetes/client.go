@@ -5,7 +5,7 @@ import (
 	"io"
 	"time"
 
-	weaveconfig "comment-project/pkg/config"
+	appconfig "comment-project/pkg/config"
 
 	"github.com/sirupsen/logrus"
 	corev1 "k8s.io/api/core/v1"
@@ -41,10 +41,10 @@ type KubeClient struct {
 	podClient  rest.Interface
 	cache      cache.Cache
 	config     *rest.Config
-	kubeconfig *weaveconfig.KubeConfig
+	kubeconfig *appconfig.KubeConfig
 }
 
-func NewClient(kubeconfig *weaveconfig.KubeConfig) (*KubeClient, error) {
+func NewClient(kubeconfig *appconfig.KubeConfig) (*KubeClient, error) {
 	config, err := config.GetConfig()
 	if err != nil {
 		return nil, err

@@ -9,14 +9,14 @@ const data = [
             setUser({
                 name: user.name ? user.name : 'admin',
                 id: 1,
-                email: "admin@weave.com",
+                email: "admin@application.com",
                 avatar: "",
                 authInfos: [],
                 groups: [{
                     id: 1,
                     name: "root",
                     kind: "system",
-                    describe: "weave+system+group",
+                    describe: "application+system+group",
                     roles: []
                 }]
             });
@@ -30,17 +30,17 @@ const data = [
             {
                 name: "admin",
                 id: '1',
-                email: "admin@weave.com",
+                email: "admin@application.com",
             },
             {
                 name: "alice",
                 id: '2',
-                email: "alice@weave.com",
+                email: "alice@application.com",
             },
             {
                 name: "bob",
                 id: '3',
-                email: "bob@weave.com",
+                email: "bob@application.com",
             },
         ]
     },
@@ -52,7 +52,7 @@ const data = [
                 "id": 1,
                 "name": "root",
                 "kind": "system",
-                "describe": "weave system group",
+                "describe": "application system group",
                 "createdAt": "2023-05-11T01:38:23.500389Z",
                 "updatedAt": "0001-01-01T00:00:00Z"
             }
@@ -64,7 +64,7 @@ const data = [
         data: {
             name: "admin",
             id: '1',
-            email: "admin@weave.com",
+            email: "admin@application.com",
         }
     },
     {
@@ -105,15 +105,15 @@ const data = [
                 "id": 1,
                 "name": "root",
                 "kind": "system",
-                "describe": "weave system group",
+                "describe": "application system group",
                 "createdAt": "2023-05-11T01:38:23.500389Z",
                 "updatedAt": "0001-01-01T00:00:00Z"
             },
             {
                 "id": 2,
-                "name": "weave",
+                "name": "application",
                 "kind": "custom",
-                "describe": "weave custom group",
+                "describe": "application custom group",
                 "createdAt": "2023-05-11T01:38:23.500389Z",
                 "updatedAt": "0001-01-01T00:00:00Z"
             },
@@ -126,7 +126,7 @@ const data = [
             "id": 1,
             "name": "root",
             "kind": "system",
-            "describe": "weave system group",
+            "describe": "application system group",
             "createdAt": "2023-05-11T01:38:23.500389Z",
             "updatedAt": "0001-01-01T00:00:00Z"
         }
@@ -155,8 +155,8 @@ const data = [
         path: /\/api\/v1\/namespaces\/.*\/deployment/,
         method: "get",
         data: {"items": [
-            {"kind":"Deployment","apiVersion":"apps/v1","metadata":{"name":"weave-server","namespace":"kube-system","uid":"c021cca3-4ddf-40a6-a631-639c58966cbf","resourceVersion":"531","generation":1,"creationTimestamp":"2023-05-11T02:49:52Z","labels":{"k8s-app":"weave-server"}},"spec":{"replicas":2,"selector":{"matchLabels":{"k8s-app":"weave-server"}},"template":{"metadata":{"creationTimestamp":null,"labels":{"k8s-app":"weave-server"}},"spec":{"containers":[{"name":"weave","image":"k8s.gcr.io/weave/weave:v1.8.6","ports":[{"name":"dns","containerPort":53,"protocol":"UDP"},{"name":"dns-tcp","containerPort":53,"protocol":"TCP"},{"name":"metrics","containerPort":9153,"protocol":"TCP"}],"resources":{"limits":{"memory":"170Mi"},"requests":{"cpu":"100m","memory":"70Mi"}},"volumeMounts":[{"name":"config-volume","readOnly":true,"mountPath":"/etc/weave"}],"livenessProbe":{"httpGet":{"path":"/health","port":8080,"scheme":"HTTP"},"initialDelaySeconds":60,"timeoutSeconds":5,"periodSeconds":10,"successThreshold":1,"failureThreshold":5},"readinessProbe":{"httpGet":{"path":"/ready","port":8181,"scheme":"HTTP"},"timeoutSeconds":1,"periodSeconds":10,"successThreshold":1,"failureThreshold":3},"terminationMessagePath":"/dev/termination-log","terminationMessagePolicy":"File","imagePullPolicy":"IfNotPresent","securityContext":{"capabilities":{"add":["NET_BIND_SERVICE"],"drop":["all"]},"readOnlyRootFilesystem":true,"allowPrivilegeEscalation":false}}],"restartPolicy":"Always","terminationGracePeriodSeconds":30,"dnsPolicy":"Default","nodeSelector":{"kubernetes.io/os":"linux"},"serviceAccountName":"weave","serviceAccount":"weave","securityContext":{},"schedulerName":"default-scheduler","tolerations":[{"key":"CriticalAddonsOnly","operator":"Exists"},{"key":"node-role.kubernetes.io/master","effect":"NoSchedule"},{"key":"node-role.kubernetes.io/control-plane","effect":"NoSchedule"}],"priorityClassName":"system-cluster-critical"}},"strategy":{"type":"RollingUpdate","rollingUpdate":{"maxUnavailable":1,"maxSurge":"25%"}},"revisionHistoryLimit":10,"progressDeadlineSeconds":600},"status":{"observedGeneration":1,"replicas":2,"updatedReplicas":2,"readyReplicas":2,"availableReplicas":2,"conditions":[{"type":"Available","status":"True","lastUpdateTime":"2023-05-11T02:50:15Z","lastTransitionTime":"2023-05-11T02:50:15Z","reason":"MinimumReplicasAvailable","message":"Deployment has minimum availability."},{"type":"Progressing","status":"True","lastUpdateTime":"2023-05-11T02:50:16Z","lastTransitionTime":"2023-05-11T02:50:06Z","reason":"NewReplicaSetAvailable","message":"ReplicaSet \"weave-64897985d\" has successfully progressed."}]}},
-            {"kind":"Deployment","apiVersion":"apps/v1","metadata":{"name":"weave-frontend","namespace":"kube-system","uid":"c021cca3-4ddf-40a6-a631-639c58966cbf","resourceVersion":"531","generation":1,"creationTimestamp":"2023-05-11T02:49:52Z","labels":{"k8s-app":"weave-server"}},"spec":{"replicas":2,"selector":{"matchLabels":{"k8s-app":"weave-server"}},"template":{"metadata":{"creationTimestamp":null,"labels":{"k8s-app":"weave-server"}},"spec":{"containers":[{"name":"weave","image":"k8s.gcr.io/weave/weave:v1.8.6","ports":[{"name":"dns","containerPort":53,"protocol":"UDP"},{"name":"dns-tcp","containerPort":53,"protocol":"TCP"},{"name":"metrics","containerPort":9153,"protocol":"TCP"}],"resources":{"limits":{"memory":"170Mi"},"requests":{"cpu":"100m","memory":"70Mi"}},"volumeMounts":[{"name":"config-volume","readOnly":true,"mountPath":"/etc/weave"}],"livenessProbe":{"httpGet":{"path":"/health","port":8080,"scheme":"HTTP"},"initialDelaySeconds":60,"timeoutSeconds":5,"periodSeconds":10,"successThreshold":1,"failureThreshold":5},"readinessProbe":{"httpGet":{"path":"/ready","port":8181,"scheme":"HTTP"},"timeoutSeconds":1,"periodSeconds":10,"successThreshold":1,"failureThreshold":3},"terminationMessagePath":"/dev/termination-log","terminationMessagePolicy":"File","imagePullPolicy":"IfNotPresent","securityContext":{"capabilities":{"add":["NET_BIND_SERVICE"],"drop":["all"]},"readOnlyRootFilesystem":true,"allowPrivilegeEscalation":false}}],"restartPolicy":"Always","terminationGracePeriodSeconds":30,"dnsPolicy":"Default","nodeSelector":{"kubernetes.io/os":"linux"},"serviceAccountName":"weave","serviceAccount":"weave","securityContext":{},"schedulerName":"default-scheduler","tolerations":[{"key":"CriticalAddonsOnly","operator":"Exists"},{"key":"node-role.kubernetes.io/master","effect":"NoSchedule"},{"key":"node-role.kubernetes.io/control-plane","effect":"NoSchedule"}],"priorityClassName":"system-cluster-critical"}},"strategy":{"type":"RollingUpdate","rollingUpdate":{"maxUnavailable":1,"maxSurge":"25%"}},"revisionHistoryLimit":10,"progressDeadlineSeconds":600},"status":{"observedGeneration":1,"replicas":2,"updatedReplicas":2,"readyReplicas":1,"availableReplicas":1,"conditions":[{"type":"Available","status":"True","lastUpdateTime":"2023-05-11T02:50:15Z","lastTransitionTime":"2023-05-11T02:50:15Z","reason":"MinimumReplicasAvailable","message":"Deployment has minimum availability."},{"type":"Progressing","status":"True","lastUpdateTime":"2023-05-11T02:50:16Z","lastTransitionTime":"2023-05-11T02:50:06Z","reason":"NewReplicaSetAvailable","message":"ReplicaSet \"weave-64897985d\" has successfully progressed."}]}}
+            {"kind":"Deployment","apiVersion":"apps/v1","metadata":{"name":"application-server","namespace":"kube-system","uid":"c021cca3-4ddf-40a6-a631-639c58966cbf","resourceVersion":"531","generation":1,"creationTimestamp":"2023-05-11T02:49:52Z","labels":{"k8s-app":"application-server"}},"spec":{"replicas":2,"selector":{"matchLabels":{"k8s-app":"application-server"}},"template":{"metadata":{"creationTimestamp":null,"labels":{"k8s-app":"application-server"}},"spec":{"containers":[{"name":"application","image":"k8s.gcr.io/application/application:v1.8.6","ports":[{"name":"dns","containerPort":53,"protocol":"UDP"},{"name":"dns-tcp","containerPort":53,"protocol":"TCP"},{"name":"metrics","containerPort":9153,"protocol":"TCP"}],"resources":{"limits":{"memory":"170Mi"},"requests":{"cpu":"100m","memory":"70Mi"}},"volumeMounts":[{"name":"config-volume","readOnly":true,"mountPath":"/etc/application"}],"livenessProbe":{"httpGet":{"path":"/health","port":8080,"scheme":"HTTP"},"initialDelaySeconds":60,"timeoutSeconds":5,"periodSeconds":10,"successThreshold":1,"failureThreshold":5},"readinessProbe":{"httpGet":{"path":"/ready","port":8181,"scheme":"HTTP"},"timeoutSeconds":1,"periodSeconds":10,"successThreshold":1,"failureThreshold":3},"terminationMessagePath":"/dev/termination-log","terminationMessagePolicy":"File","imagePullPolicy":"IfNotPresent","securityContext":{"capabilities":{"add":["NET_BIND_SERVICE"],"drop":["all"]},"readOnlyRootFilesystem":true,"allowPrivilegeEscalation":false}}],"restartPolicy":"Always","terminationGracePeriodSeconds":30,"dnsPolicy":"Default","nodeSelector":{"kubernetes.io/os":"linux"},"serviceAccountName":"application","serviceAccount":"application","securityContext":{},"schedulerName":"default-scheduler","tolerations":[{"key":"CriticalAddonsOnly","operator":"Exists"},{"key":"node-role.kubernetes.io/master","effect":"NoSchedule"},{"key":"node-role.kubernetes.io/control-plane","effect":"NoSchedule"}],"priorityClassName":"system-cluster-critical"}},"strategy":{"type":"RollingUpdate","rollingUpdate":{"maxUnavailable":1,"maxSurge":"25%"}},"revisionHistoryLimit":10,"progressDeadlineSeconds":600},"status":{"observedGeneration":1,"replicas":2,"updatedReplicas":2,"readyReplicas":2,"availableReplicas":2,"conditions":[{"type":"Available","status":"True","lastUpdateTime":"2023-05-11T02:50:15Z","lastTransitionTime":"2023-05-11T02:50:15Z","reason":"MinimumReplicasAvailable","message":"Deployment has minimum availability."},{"type":"Progressing","status":"True","lastUpdateTime":"2023-05-11T02:50:16Z","lastTransitionTime":"2023-05-11T02:50:06Z","reason":"NewReplicaSetAvailable","message":"ReplicaSet \"application-64897985d\" has successfully progressed."}]}},
+            {"kind":"Deployment","apiVersion":"apps/v1","metadata":{"name":"application-frontend","namespace":"kube-system","uid":"c021cca3-4ddf-40a6-a631-639c58966cbf","resourceVersion":"531","generation":1,"creationTimestamp":"2023-05-11T02:49:52Z","labels":{"k8s-app":"application-server"}},"spec":{"replicas":2,"selector":{"matchLabels":{"k8s-app":"application-server"}},"template":{"metadata":{"creationTimestamp":null,"labels":{"k8s-app":"application-server"}},"spec":{"containers":[{"name":"application","image":"k8s.gcr.io/application/application:v1.8.6","ports":[{"name":"dns","containerPort":53,"protocol":"UDP"},{"name":"dns-tcp","containerPort":53,"protocol":"TCP"},{"name":"metrics","containerPort":9153,"protocol":"TCP"}],"resources":{"limits":{"memory":"170Mi"},"requests":{"cpu":"100m","memory":"70Mi"}},"volumeMounts":[{"name":"config-volume","readOnly":true,"mountPath":"/etc/application"}],"livenessProbe":{"httpGet":{"path":"/health","port":8080,"scheme":"HTTP"},"initialDelaySeconds":60,"timeoutSeconds":5,"periodSeconds":10,"successThreshold":1,"failureThreshold":5},"readinessProbe":{"httpGet":{"path":"/ready","port":8181,"scheme":"HTTP"},"timeoutSeconds":1,"periodSeconds":10,"successThreshold":1,"failureThreshold":3},"terminationMessagePath":"/dev/termination-log","terminationMessagePolicy":"File","imagePullPolicy":"IfNotPresent","securityContext":{"capabilities":{"add":["NET_BIND_SERVICE"],"drop":["all"]},"readOnlyRootFilesystem":true,"allowPrivilegeEscalation":false}}],"restartPolicy":"Always","terminationGracePeriodSeconds":30,"dnsPolicy":"Default","nodeSelector":{"kubernetes.io/os":"linux"},"serviceAccountName":"application","serviceAccount":"application","securityContext":{},"schedulerName":"default-scheduler","tolerations":[{"key":"CriticalAddonsOnly","operator":"Exists"},{"key":"node-role.kubernetes.io/master","effect":"NoSchedule"},{"key":"node-role.kubernetes.io/control-plane","effect":"NoSchedule"}],"priorityClassName":"system-cluster-critical"}},"strategy":{"type":"RollingUpdate","rollingUpdate":{"maxUnavailable":1,"maxSurge":"25%"}},"revisionHistoryLimit":10,"progressDeadlineSeconds":600},"status":{"observedGeneration":1,"replicas":2,"updatedReplicas":2,"readyReplicas":1,"availableReplicas":1,"conditions":[{"type":"Available","status":"True","lastUpdateTime":"2023-05-11T02:50:15Z","lastTransitionTime":"2023-05-11T02:50:15Z","reason":"MinimumReplicasAvailable","message":"Deployment has minimum availability."},{"type":"Progressing","status":"True","lastUpdateTime":"2023-05-11T02:50:16Z","lastTransitionTime":"2023-05-11T02:50:06Z","reason":"NewReplicaSetAvailable","message":"ReplicaSet \"application-64897985d\" has successfully progressed."}]}}
         ]}
     },
     {
@@ -167,14 +167,14 @@ const data = [
                 "apiVersion": "v1",
                 "kind": "Pod",
                 "metadata": {
-                    "name": "weave-64897985d-lxcrj",
+                    "name": "application-64897985d-lxcrj",
                     "namespace": "demo",
                 },
                 "spec": {
                     "containers": [
                         {
-                            "image": "k8s.gcr.io/weave/weave:v1.0.0",
-                            "name": "weave"
+                            "image": "k8s.gcr.io/application/application:v1.0.0",
+                            "name": "application"
                         }
                     ],
                     "dnsPolicy": "Default",
@@ -189,14 +189,14 @@ const data = [
                 "apiVersion": "v1",
                 "kind": "Pod",
                 "metadata": {
-                    "name": "weave-64897985d-he27c",
+                    "name": "application-64897985d-he27c",
                     "namespace": "demo",
                 },
                 "spec": {
                     "containers": [
                         {
-                            "image": "k8s.gcr.io/weave/weave:v1.0.0",
-                            "name": "weave"
+                            "image": "k8s.gcr.io/application/application:v1.0.0",
+                            "name": "application"
                         }
                     ],
                     "dnsPolicy": "Default",
@@ -213,8 +213,8 @@ const data = [
         path: '/api/v1/posts',
         method: "get",
         data: [
-            {"id":1,"name":"First Post","content":"","summary":"","creatorId":1,"creator":{"id":1,"name":"admin","email":"admin@weave.com","avatar":"","authInfos":null,"groups":null,"roles":null,"createdAt":"2023-05-11T01:38:23.483794Z","updatedAt":"0001-01-01T00:00:00Z"},"tags":[],"categories":[],"comments":null,"views":23,"likes":0,"userLiked":false,"createdAt":"2023-05-11T01:38:23.533917Z","updatedAt":"0001-01-01T00:00:00Z"},
-            {"id":1,"name":"Weave Document","content":"","summary":"","creatorId":1,"creator":{"id":1,"name":"admin","email":"admin@weave.com","avatar":"","authInfos":null,"groups":null,"roles":null,"createdAt":"2023-05-11T01:38:23.483794Z","updatedAt":"0001-01-01T00:00:00Z"},"tags":[],"categories":[],"comments":null,"views":23,"likes":0,"userLiked":false,"createdAt":"2023-05-11T01:38:23.533917Z","updatedAt":"0001-01-01T00:00:00Z"}
+            {"id":1,"name":"First Post","content":"","summary":"","creatorId":1,"creator":{"id":1,"name":"admin","email":"admin@application.com","avatar":"","authInfos":null,"groups":null,"roles":null,"createdAt":"2023-05-11T01:38:23.483794Z","updatedAt":"0001-01-01T00:00:00Z"},"tags":[],"categories":[],"comments":null,"views":23,"likes":0,"userLiked":false,"createdAt":"2023-05-11T01:38:23.533917Z","updatedAt":"0001-01-01T00:00:00Z"},
+            {"id":1,"name":"Application Document","content":"","summary":"","creatorId":1,"creator":{"id":1,"name":"admin","email":"admin@application.com","avatar":"","authInfos":null,"groups":null,"roles":null,"createdAt":"2023-05-11T01:38:23.483794Z","updatedAt":"0001-01-01T00:00:00Z"},"tags":[],"categories":[],"comments":null,"views":23,"likes":0,"userLiked":false,"createdAt":"2023-05-11T01:38:23.533917Z","updatedAt":"0001-01-01T00:00:00Z"}
         ]
     },
     {
@@ -223,7 +223,7 @@ const data = [
         data: {
             id: 1,
             createdAt: "2023-04-28T01:38:23.500389Z",
-            name: "Weave Post Demo",
+            name: "Application Post Demo",
             creator: {"id":1,"name":"admin"},
             views: "108",
             likes: "16",

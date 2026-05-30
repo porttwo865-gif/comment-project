@@ -11,7 +11,7 @@ import (
 )
 
 const (
-	Issuer = "weave.io"
+	Issuer = "application.local"
 )
 
 type CustomClaims struct {

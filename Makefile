@@ -10,7 +10,7 @@ init: postgres redis ## initialize local postgres and redis containers
 	git config core.hooksPath .githooks
 
 backend-build: ## build backend server
-	cd $(BACKEND_DIR) && go build -o bin/weave main.go
+	cd $(BACKEND_DIR) && go build -o bin/server main.go
 
 backend-run: ## run backend server
 	cd $(BACKEND_DIR) && go run main.go
@@ -42,7 +42,7 @@ postgres: ## initialize postgres database
 	cat $(BACKEND_DIR)/scripts/db.sql | docker exec -i mypostgres psql -U postgres
 
 exec-db: ## open postgres shell
-	docker exec -it mypostgres psql -d weave -U postgres
+	docker exec -it mypostgres psql -d application -U postgres
 
 redis: ## initialize redis
 	@docker start myredis || docker run --name myredis -d -p 6379:6379 redis --appendonly yes --requirepass 123456
@@ -50,18 +50,18 @@ redis: ## initialize redis
 certs: ## generate local development certificates
 	cd $(BACKEND_DIR) && ./scripts/cert.sh
 
-BACKEND_IMG := weave-backend
+BACKEND_IMG := application-backend
 docker-build-backend: ## build backend image
 	docker build -t $(BACKEND_IMG) $(BACKEND_DIR)
 
 docker-run-backend: ## run backend image
 	docker run --network host -v $(CURDIR)/$(BACKEND_DIR)/config:/config -v /var/run/docker.sock:/var/run/docker.sock $(BACKEND_IMG)
 
-FRONTEND_IMG := weave-frontend
+FRONTEND_IMG := application-frontend
 docker-build-frontend: ## build frontend image
 	docker build --build-arg BUILD_OPTS=build -t $(FRONTEND_IMG) $(FRONTEND_DIR)
 
-MOCK_FRONTEND_IMG := weave-frontend:mock
+MOCK_FRONTEND_IMG := application-frontend:mock
 docker-build-frontend-mock: ## build mock frontend image
 	docker build --build-arg BUILD_OPTS=build-with-mock -t $(MOCK_FRONTEND_IMG) $(FRONTEND_DIR)
 

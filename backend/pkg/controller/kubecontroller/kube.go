@@ -26,7 +26,7 @@ import (
 )
 
 const (
-	prefix        = "weave.io"
+	prefix        = "application.local"
 	platformLabel = prefix + "/platform"
 	creator       = prefix + "/creator"
 	updater       = prefix + "/updater"

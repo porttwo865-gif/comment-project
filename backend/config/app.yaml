@@ -12,7 +12,7 @@ server:
       burst: 50
       qps: 10
       cacheSize: 2048
-  jwtSecret: weaveserver
+  jwtSecret: development-only-secret
 
 docker:
   enable: true # enable docker, start dockerd at first
@@ -27,7 +27,7 @@ kubernetes:
 db:
   port: 5432
   host: "localhost"
-  name: "weave"
+  name: "application"
   user: "postgres"
   password: "123456"
   migrate: true

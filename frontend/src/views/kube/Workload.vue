@@ -342,22 +342,22 @@ const createApp = () => {
             name: newApp.name,
             namespace: newApp.namespace,
             annotations: {
-                "weave.io/platform": "true",
-                "weave.io/describe": newApp.describe,
+                "application.local/platform": "true",
+                "application.local/describe": newApp.describe,
             },
             labels: {
-                "weave.io/platform": "true",
-                "weave.io/app": newApp.name,
+                "application.local/platform": "true",
+                "application.local/app": newApp.name,
             }
         },
         spec: {
             replicas: newApp.replicas,
             selector: {
-                matchLabels: { "weave.io/app": newApp.name }
+                matchLabels: { "application.local/app": newApp.name }
             },
             template: {
                 metadata: {
-                    labels: { "weave.io/app": newApp.name }
+                    labels: { "application.local/app": newApp.name }
                 },
                 spec: {
                     containers: [{

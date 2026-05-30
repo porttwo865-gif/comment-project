@@ -162,16 +162,16 @@ const newService = {
         metadata: {
             name: {},
             annotations: {
-                "weave.io/platform": "true",
+                "application.local/platform": "true",
             },
             labels: {
-                "weave.io/platform": "true",
-                "weave.io/service": {},
+                "application.local/platform": "true",
+                "application.local/service": {},
             }
         },
         spec: {
             selector: {
-                "weave.io/app": {}
+                "application.local/app": {}
             },
             ports: [
                 {

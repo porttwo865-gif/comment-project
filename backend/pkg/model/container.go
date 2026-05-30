@@ -13,7 +13,7 @@ import (
 
 const (
 	AppNameLabel     = `app`
-	AppPateformLabel = `weave.io`
+	AppPateformLabel = `application.local`
 	AppPateformValue = `true`
 
 	timeFormat = `2006-01-02T15:04:05`

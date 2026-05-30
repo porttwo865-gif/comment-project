@@ -6,7 +6,7 @@ import './styles/index.css'
 import 'element-plus/es/components/message/style/css'
 import 'element-plus/es/components/notification/style/css'
 
-if (import.meta.env.WEAVE_MOCK) {
+if (import.meta.env.APP_MOCK) {
     import('./mock')
 }
 

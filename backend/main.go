@@ -16,9 +16,9 @@ var (
 	appConfig    = flag.String("config", "config/app.yaml", "application config path")
 )
 
-// @title           Weave Server API
+// @title           Application Server API
 // @version         2.0
-// @description     This is a weave server api doc.
+// @description     Application server API documentation.
 
 // @license.name  Apache 2.0
 // @license.url   http://www.apache.org/licenses/LICENSE-2.0.html

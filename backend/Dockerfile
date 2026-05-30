@@ -1,10 +1,10 @@
 FROM golang:alpine as builder
-WORKDIR /weave
+WORKDIR /app
 COPY ["main.go", "go.mod", "go.sum", "./"]
 COPY docs/ docs/
 COPY pkg/ pkg/
-RUN go build
+RUN go build -o server
 
 FROM alpine
-COPY --from=builder /weave/weave /
-ENTRYPOINT ["/weave"]
+COPY --from=builder /app/server /
+ENTRYPOINT ["/server"]

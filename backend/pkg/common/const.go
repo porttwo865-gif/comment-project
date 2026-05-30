@@ -1,7 +1,7 @@
 package common
 
 const (
-	AppName                = `weave`
+	AppName                = `application`
 	UserContextKey         = `user`
 	TraceContextKey        = `trace`
 	RequestInfoContextKey  = `requestInfo`

@@ -162,7 +162,7 @@ const newIngress = {
             name: {},
             namespace: {},
             labels: {
-                "weave.io/platform": "true",
+                "application.local/platform": "true",
             }
         },
         spec: {

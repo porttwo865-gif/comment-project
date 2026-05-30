@@ -40,8 +40,8 @@
         </template>
         <el-table :data="getItems(filter)" class="w-full max-h-full">
           <el-table-column prop="metadata.name" label="Name" />
-          <el-table-column prop="metadata.labels['weave.io/group']" label="Group" />
-          <el-table-column prop="metadata.annotations['weave.io/describe']" label="Describe" />
+          <el-table-column prop="metadata.labels['application.local/group']" label="Group" />
+          <el-table-column prop="metadata.annotations['application.local/describe']" label="Describe" />
           <el-table-column prop="metadata.creationTimestamp" label="CreateAt" min-width="120px" />
           <el-table-column label="Operation">
             <template #default="scope">
@@ -148,14 +148,14 @@ const createNamespace = () => {
     metadata: {
       name: group.name,
       annotations: {
-        "weave.io/platform": "true",
-        "weave.io/describe": group.describe,
-        "weave.io/group": group.name,
-        "weave.io/group_id": `${group.id}`
+        "application.local/platform": "true",
+        "application.local/describe": group.describe,
+        "application.local/group": group.name,
+        "application.local/group_id": `${group.id}`
       },
       labels: {
-        "weave.io/platform": "true",
-        "weave.io/group": group.name,
+        "application.local/platform": "true",
+        "application.local/group": group.name,
       }
     }
   }).then((response) => {

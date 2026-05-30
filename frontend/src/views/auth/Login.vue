@@ -159,7 +159,7 @@ const oauthLogin = (authType) => {
   const endpoint = authInfo[authType].endpoint;
   const scope = authInfo[authType].scope;
   const clientId = authInfo[authType].clientId;
-  const state = btoa(`${window.location.search}&app=weave&oauth=${authType}`)
+  const state = btoa(`${window.location.search}&app=application&oauth=${authType}`)
 
   if (authType === "google") {
     uri = `${endpoint}?client_id=${clientId}&redirect_uri=${redirectUri}&scope=${scope}&response_type=code&state=${state}`;
