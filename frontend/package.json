@@ -1,12 +1,11 @@
 {
-  "name": "weave",
+  "name": "application-frontend",
   "version": "0.0.1",
   "scripts": {
     "dev": "vite",
-    "mock": "WEAVE_MOCK=true WEAVE_BASE=/weave/ vite",
+    "mock": "APP_MOCK=true vite",
     "build": "vite build",
-    "build-with-mock": "WEAVE_MOCK=true vite build",
-    "build-gh-page": "WEAVE_MOCK=true WEAVE_BASE=/weave/ vite build",
+    "build-with-mock": "APP_MOCK=true vite build",
     "preview": "vite preview"
   },
   "dependencies": {

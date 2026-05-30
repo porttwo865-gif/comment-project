@@ -1,8 +1,8 @@
 {
     "swagger": "2.0",
     "info": {
-        "description": "This is a weave server api doc.",
-        "title": "Weave Server API",
+        "description": "Application server API documentation.",
+        "title": "Application Server API",
         "contact": {},
         "license": {
             "name": "Apache 2.0",

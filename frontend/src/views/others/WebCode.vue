@@ -18,13 +18,13 @@ const data = ref(`apiVersion: apps/v1
 kind: Deployment
 metadata:
   annotations:
-    weave.io/platform: "true"
+    application.local/platform: "true"
   creationTimestamp: "2022-06-08T07:30:32Z"
   generation: 1
   labels:
-    weave.io/app: app-demo
-    weave.io/creator: admin
-    weave.io/platform: "true"
+    application.local/app: app-demo
+    application.local/creator: admin
+    application.local/platform: "true"
   name: app-tets
   namespace: default
   resourceVersion: "11192156"
@@ -35,7 +35,7 @@ spec:
   revisionHistoryLimit: 10
   selector:
     matchLabels:
-      weave.io/app: app-demo
+      application.local/app: app-demo
   strategy:
     rollingUpdate:
       maxSurge: 25%
@@ -45,7 +45,7 @@ spec:
     metadata:
       creationTimestamp: null
       labels:
-        weave.io/app: app-demo
+        application.local/app: app-demo
     spec:
       containers:
       - image: nginx

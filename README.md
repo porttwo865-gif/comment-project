@@ -1,6 +1,6 @@
 # Application Starter
 
-Go and Vue application starter based on the Weave project structure.
+Go and Vue application starter.
 
 ## Structure
 

@@ -9,14 +9,14 @@ import vueJsx from '@vitejs/plugin-vue-jsx';
 import fs from 'fs'
 
 // env must start with this prefix. in .env config
-const envPrefix = 'WEAVE_';
+const envPrefix = 'APP_';
 
 // https://vitejs.dev/config/
 export default ({ mode }) => {
   process.env = { ...process.env, ...loadEnv(mode, process.cwd(), envPrefix) };
 
   return defineConfig({
-    base: process.env.WEAVE_BASE,
+    base: process.env.APP_BASE,
     resolve: {
       alias: {
         '@': resolve(__dirname, 'src'),
@@ -52,8 +52,8 @@ export default ({ mode }) => {
     envPrefix: envPrefix,
     server: {
       // if your frontend not in the localhost, please uncomment the https config meanwhile
-      host: process.env.WEAVE_HOST,
-      port: process.env.WEAVE_PORT,
+      host: process.env.APP_HOST,
+      port: process.env.APP_PORT,
       // https: {
       //   ca: fs.readFileSync('../backend/certs/root.crt'),
       //   key: fs.readFileSync('../backend/certs/frontend.key'),
@@ -61,7 +61,7 @@ export default ({ mode }) => {
       // },
       proxy: {
         '/api': {
-          target: process.env.WEAVE_SERVER,
+          target: process.env.APP_SERVER,
           changeOrigin: true,
           ws: true,
         }

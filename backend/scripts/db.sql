@@ -1,6 +1,6 @@
-CREATE DATABASE weave;
+CREATE DATABASE application;
 
-\c weave;
+\c application;
 
 CREATE TABLE IF NOT EXISTS users (
     id BIGSERIAL PRIMARY KEY NOT NULL,
@@ -14,8 +14,8 @@ CREATE TABLE IF NOT EXISTS users (
 );
 
 INSERT INTO users (name, email, password, created_at) VALUES
-    ('admin', 'admin@weave.com', '$2a$10$5whQjJqSdL18PrEP.z/gZOubMKhFB38K0CvHWdnaQodb/H3yeG4J2', LOCALTIMESTAMP),
-    ('demo', 'admin@weave.com', '$2a$10$5whQjJqSdL18PrEP.z/gZOubMKhFB38K0CvHWdnaQodb/H3yeG4J2', LOCALTIMESTAMP);
+    ('admin', 'admin@example.com', '$2a$10$5whQjJqSdL18PrEP.z/gZOubMKhFB38K0CvHWdnaQodb/H3yeG4J2', LOCALTIMESTAMP),
+    ('demo', 'demo@example.com', '$2a$10$5whQjJqSdL18PrEP.z/gZOubMKhFB38K0CvHWdnaQodb/H3yeG4J2', LOCALTIMESTAMP);
 
 CREATE TABLE IF NOT EXISTS auth_infos (
     id BIGSERIAL PRIMARY KEY NOT NULL,
@@ -44,7 +44,7 @@ CREATE TABLE IF NOT EXISTS groups (
 );
 
 INSERT INTO groups (name, kind, describe, created_at) VALUES
-    ('root', 'system', 'weave system group', LOCALTIMESTAMP),
+    ('root', 'system', 'application system group', LOCALTIMESTAMP),
     ('system:authenticated', 'system', 'system group contains all authenticated user', LOCALTIMESTAMP),
     ('system:unauthenticated', 'system', 'system group contains all unauthenticated user', LOCALTIMESTAMP)  ON CONFLICT DO NOTHING;
 

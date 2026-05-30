@@ -2614,8 +2614,8 @@ var SwaggerInfo = &swag.Spec{
 	Host:             "localhost:8080",
 	BasePath:         "/",
 	Schemes:          []string{},
-	Title:            "Weave Server API",
-	Description:      "This is a weave server api doc.",
+	Title:            "Application Server API",
+	Description:      "Application server API documentation.",
 	InfoInstanceName: "swagger",
 	SwaggerTemplate:  docTemplate,
 }
