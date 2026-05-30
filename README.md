@@ -5,7 +5,7 @@ Go + Vue 3 前后端项目骨架。
 ## 目录结构
 
 ```text
-backend/   Go API 服务、配置、数据库脚本和 Swagger 文件
+backend/   Go API 服务、配置、数据库 migration 和 Swagger 文件
 frontend/  Vue 3 + Vite 前端应用
 ```
 
@@ -15,6 +15,13 @@ frontend/  Vue 3 + Vite 前端应用
 - Node.js 22 或更高版本
 - npm
 - Docker Desktop 或 Docker Engine，用于本地 PostgreSQL 和 Redis
+- [golang-migrate](https://github.com/golang-migrate/migrate)，用于管理数据库 schema 版本
+
+首次使用 migration 命令时安装 CLI：
+
+```bash
+make migrate-install
+```
 
 查看可用命令：
 
@@ -26,7 +33,7 @@ make help
 
 ### 1. 初始化依赖服务
 
-启动 PostgreSQL 和 Redis，并初始化数据库：
+启动 PostgreSQL 和 Redis，创建数据库，并执行待应用的 migration：
 
 ```bash
 make init
@@ -39,7 +46,7 @@ mypostgres  localhost:5432
 myredis     localhost:6379
 ```
 
-数据库初始化脚本可以重复执行。默认数据库名为 `application`。
+默认数据库名为 `application`。已经执行过的 migration 不会重复执行。
 
 ### 2. 启动后端
 
@@ -107,6 +114,7 @@ backend/config/app.yaml
 - Redis 默认启用，可将 `redis.enable` 改为 `false` 关闭。
 - Docker 不可用时，容器管理接口不可用。无需容器能力时可将 `docker.enable` 改为 `false`。
 - Kubernetes 不可用时，相关接口会自动禁用。如需使用，请配置 `KUBECONFIG`。
+- 数据库 schema 由 `backend/migrations/` 管理。`db.migrate` 默认关闭，避免 GORM 自动改表。
 - `server.jwtSecret` 是开发占位值，部署前必须替换。
 - OAuth 的 `clientId` 和 `clientSecret` 需要按部署环境配置。
 
@@ -166,7 +174,13 @@ frontend/dist/
 | --- | --- |
 | `make help` | 查看全部 Makefile 命令 |
 | `make init` | 启动 PostgreSQL、Redis 并初始化数据库 |
-| `make postgres` | 单独启动并初始化 PostgreSQL |
+| `make postgres` | 单独启动 PostgreSQL |
+| `make db-create` | 创建本地 `application` 数据库 |
+| `make db-migrate-up` | 执行全部待应用 migration |
+| `make db-migrate-down` | 回滚最近一个 migration |
+| `make db-migrate-version` | 查看当前 migration 版本 |
+| `make db-migrate-create name=add_example` | 创建一对 migration 文件 |
+| `make migrate-install` | 安装 `golang-migrate` CLI |
 | `make redis` | 单独启动 Redis |
 | `make exec-db` | 进入 PostgreSQL 命令行 |
 | `make backend-run` | 启动后端开发服务 |
@@ -178,6 +192,54 @@ frontend/dist/
 | `make frontend-install` | 安装前端依赖 |
 | `make frontend-run` | 启动前端开发服务 |
 | `make frontend-build` | 构建前端生产资源 |
+
+## 数据库 Migration
+
+Migration 文件位于：
+
+```text
+backend/migrations/
+```
+
+文件按版本成对存在：
+
+```text
+000001_init_schema.up.sql
+000001_init_schema.down.sql
+```
+
+创建新的 migration：
+
+```bash
+make db-migrate-create name=add_user_status
+```
+
+生成文件后，分别编写升级和回滚 SQL，再应用 migration：
+
+```bash
+make db-migrate-up
+```
+
+查看当前版本：
+
+```bash
+make db-migrate-version
+```
+
+回滚最近一次 migration：
+
+```bash
+make db-migrate-down
+```
+
+连接非默认数据库时覆盖 `DATABASE_URL`：
+
+```bash
+make db-migrate-up \
+  DATABASE_URL='postgres://postgres:password@localhost:5432/application?sslmode=disable'
+```
+
+不要修改已经在共享环境执行过的 migration。表结构变化应通过新增 migration 提交。
 
 ## Mock 前端
 
