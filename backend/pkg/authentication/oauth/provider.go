@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/qingwave/weave/pkg/config"
-	"github.com/qingwave/weave/pkg/model"
+	"comment-project/pkg/config"
+	"comment-project/pkg/model"
 
 	"golang.org/x/oauth2"
 )

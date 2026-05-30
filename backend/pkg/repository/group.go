@@ -1,8 +1,8 @@
 package repository
 
 import (
-	"github.com/qingwave/weave/pkg/database"
-	"github.com/qingwave/weave/pkg/model"
+	"comment-project/pkg/database"
+	"comment-project/pkg/model"
 
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"

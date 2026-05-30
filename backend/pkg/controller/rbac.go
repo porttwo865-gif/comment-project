@@ -3,9 +3,9 @@ package controller
 import (
 	"net/http"
 
-	"github.com/qingwave/weave/pkg/common"
-	"github.com/qingwave/weave/pkg/model"
-	"github.com/qingwave/weave/pkg/service"
+	"comment-project/pkg/common"
+	"comment-project/pkg/model"
+	"comment-project/pkg/service"
 
 	"github.com/gin-gonic/gin"
 )

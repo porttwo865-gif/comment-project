@@ -4,8 +4,8 @@ import (
 	"regexp"
 	"strconv"
 
-	"github.com/qingwave/weave/pkg/model"
-	"github.com/qingwave/weave/pkg/repository"
+	"comment-project/pkg/model"
+	"comment-project/pkg/repository"
 )
 
 type postService struct {

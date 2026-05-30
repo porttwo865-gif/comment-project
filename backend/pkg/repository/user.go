@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strconv"
 
-	"github.com/qingwave/weave/pkg/database"
-	"github.com/qingwave/weave/pkg/model"
+	"comment-project/pkg/database"
+	"comment-project/pkg/model"
 
 	"github.com/sirupsen/logrus"
 	"gorm.io/gorm"

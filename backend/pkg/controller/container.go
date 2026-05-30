@@ -11,10 +11,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/qingwave/weave/pkg/common"
-	"github.com/qingwave/weave/pkg/library/docker"
-	"github.com/qingwave/weave/pkg/model"
-	"github.com/qingwave/weave/pkg/utils/trace"
+	"comment-project/pkg/common"
+	"comment-project/pkg/library/docker"
+	"comment-project/pkg/model"
+	"comment-project/pkg/utils/trace"
 
 	"github.com/docker/docker/api/types/container"
 	"github.com/docker/docker/api/types/filters"

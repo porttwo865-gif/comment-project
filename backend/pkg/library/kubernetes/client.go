@@ -5,7 +5,7 @@ import (
 	"io"
 	"time"
 
-	weaveconfig "github.com/qingwave/weave/pkg/config"
+	weaveconfig "comment-project/pkg/config"
 
 	"github.com/sirupsen/logrus"
 	corev1 "k8s.io/api/core/v1"

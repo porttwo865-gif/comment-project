@@ -1,9 +1,9 @@
 package authorization
 
 import (
-	"github.com/qingwave/weave/pkg/model"
-	"github.com/qingwave/weave/pkg/repository"
-	"github.com/qingwave/weave/pkg/utils/request"
+	"comment-project/pkg/model"
+	"comment-project/pkg/repository"
+	"comment-project/pkg/utils/request"
 )
 
 var store repository.Repository

@@ -6,9 +6,9 @@ import (
 
 	"github.com/gin-gonic/gin"
 	"github.com/go-logr/logr"
-	"github.com/qingwave/weave/pkg/model"
-	"github.com/qingwave/weave/pkg/utils/request"
-	"github.com/qingwave/weave/pkg/utils/trace"
+	"comment-project/pkg/model"
+	"comment-project/pkg/utils/request"
+	"comment-project/pkg/utils/trace"
 	"github.com/stretchr/testify/assert"
 )
 

@@ -3,8 +3,8 @@ package middleware
 import (
 	"time"
 
-	"github.com/qingwave/weave/pkg/common"
-	utiltrace "github.com/qingwave/weave/pkg/utils/trace"
+	"comment-project/pkg/common"
+	utiltrace "comment-project/pkg/utils/trace"
 
 	"github.com/bombsimon/logrusr/v2"
 	"github.com/gin-gonic/gin"

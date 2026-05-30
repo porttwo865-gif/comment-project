@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/qingwave/weave/pkg/model"
+	"comment-project/pkg/model"
 	"github.com/stretchr/testify/assert"
 )
 

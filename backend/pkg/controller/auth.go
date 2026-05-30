@@ -4,11 +4,11 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"github.com/qingwave/weave/pkg/authentication"
-	"github.com/qingwave/weave/pkg/authentication/oauth"
-	"github.com/qingwave/weave/pkg/common"
-	"github.com/qingwave/weave/pkg/model"
-	"github.com/qingwave/weave/pkg/service"
+	"comment-project/pkg/authentication"
+	"comment-project/pkg/authentication/oauth"
+	"comment-project/pkg/common"
+	"comment-project/pkg/model"
+	"comment-project/pkg/service"
 
 	"github.com/gin-gonic/gin"
 )

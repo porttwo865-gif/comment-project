@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"strconv"
 
-	"github.com/qingwave/weave/pkg/model"
-	"github.com/qingwave/weave/pkg/repository"
+	"comment-project/pkg/model"
+	"comment-project/pkg/repository"
 
 	"golang.org/x/crypto/bcrypt"
 	"gorm.io/gorm"
