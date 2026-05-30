@@ -2,6 +2,8 @@
 .env
 .env.*
 !.env.example
+!web/.env
+!web/.env.production
 .idea/
 __pycache__/
 *.pyc
@@ -14,6 +16,14 @@ api/bin/
 api/.air.toml
 web/node_modules/
 web/dist/
+/bin
+cover.out
+coverage.txt
+vendor/
+
+# Generate local development certificates with scripts/cert.sh
+certs/*
+!certs/.gitkeep
 
 # AIWG — ignore only high-churn runtime subdirs, NOT .aiwg/ itself
 .aiwg/working/
